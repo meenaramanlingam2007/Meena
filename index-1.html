@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meena's Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: skyblue;
+      color: #333;
+    }
+    header {
+      background: #0288d1;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      color: #01579b;
+      border-bottom: 2px solid #0288d1;
+      padding-bottom: 5px;
+    }
+    ul {
+      list-style: square;
+      margin-left: 20px;
+    }
+    footer {
+      background: #0288d1;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    .highlight {
+      font-weight: bold;
+      color: #d32f2f;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Meena's Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! My name is <span class="highlight">Meena</span>. I am passionate about web development and creating beautiful, user-friendly websites.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li>Portfolio Website – Personal portfolio built using HTML, CSS, and JS.</li>
+      <li>Todo App – Simple task management web app.</li>
+      <li>Weather App – Fetches real-time weather updates using API.</li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p><b>Bachelor of Computer Applications (BCA)</b> – Arcot Sri Mahalakshmi Women’s College, Villapakkam</p>
+    <p><b>Higher Secondary School</b> – ABC School</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>React.js, Node.js</li>
+      <li>Database Management (MySQL, MongoDB)</li>
+      <li>Problem Solving & Teamwork</li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <p><b>Web Developer Intern</b> – Tech Company (2023)</p>
+    <ul>
+      <li>Worked on responsive web design.</li>
+      <li>Built interactive features using JavaScript.</li>
+    </ul>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <ul>
+      <li>Won 1st place in Web Design Hackathon.</li>
+      <li>Certified in Full Stack Development.</li>
+      <li>Published research on Web Accessibility.</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: meena@example.com</p>
+    <p>Phone: +91 98765 43210</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Meena | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Smooth scroll effect
+    document.querySelectorAll('nav a').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href'))
+          .scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
